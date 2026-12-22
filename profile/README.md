@@ -1,4 +1,4 @@
-# this ir our organization's README
+# this is our organization's README
 
 what would u prefer to be: <br>
 1 - a duck with an amazing haircut <br>
