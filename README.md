@@ -1,3 +1,3 @@
-# this ir our organization's README
+# this is our organization's README
 
 check the question in the org's READEme
